@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR3j0024/SBCK/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 獨斷序或有遺予漢左中郎將蔡邕獨斷喜其書之近古也爰命二刻之嗟乎邕在東漢本以文學見重於時而且以孝行名何失足雚奸竟罹誅殛則所謂孝所謂學者亦可知矣士君子立身一敗萬事瓦裂者可鍳也巳然班孟堅有漢書而伯喈有此固足傳也若彼鈎黨諸君子舉不頼是卒烜赫宇宙間與風霆日星相爲悠乆乃不待刻而自流􅄛布􅇴使邕得與斯列則死且不朽而是書雖不傳可也覽者尚當有感於斯云云弘治癸亥孟秋之吉賜進士第僉湖廣按察司事分巡湖北道安成劉遜序
+  hash: sha256:4ea39763b906ab0f9a29598ea3eb86935294d471a5de2726e2aa88dd4cd99950
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3j0024_SBCK_000-1a}
+metadata:
+  title: 獨斷
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+  date: '2015-09-12 00:49:52.176666'
+  source:
+    repository: kanripo
+    path: KR3j0024/KR3j0024_000.txt
+hash: sha256:6551d3a0c7a9821e381083281fc47eea30d47a759d0de16f0bc936a48d9c0cf3

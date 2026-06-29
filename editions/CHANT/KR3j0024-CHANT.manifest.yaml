@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR3j0024/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3j0024/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 獨斷
+  identifiers:
+    krp: KR3j0024
+  tags:
+    tls-dates: dat05000
+    kr-categories: KR3j
+    tls-internal:
+    - tr-en
+    - swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0024.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3j0024_001-CHANT.yaml, hash: 'sha256:20183c6b64bcfd86236391b0e1891803e4c53cb66308be5824f06915ccf157df'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3j0024_001-CHANT.markers.yaml, hash: 'sha256:47b8b0a11bc0cd3829e1e4efa4617f027cebb7730cff704259f0bdcc68638e8d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3j0024_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 9892
+  label: 獨斷
+  type: section
+  level: 1
+hash: sha256:f8767381c08f55081da1316d394fa3210982e66b1f49236cb2f6496341489977

@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR3j0024/SBCK/v1
+canonical_location: https://kanripo.org/bkk/KR3j0024/SBCK/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 獨斷
+  date: '2015-09-12 00:49:52.176666'
+  source:
+    repository: kanripo
+    path: KR3j0024
+  edition:
+    short: SBCK
+    label: 【四部叢刊】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3j0024_000-SBCK.yaml, hash: 'sha256:6551d3a0c7a9821e381083281fc47eea30d47a759d0de16f0bc936a48d9c0cf3'}
+  - {seq: 1, filename: KR3j0024_001-SBCK.yaml, hash: 'sha256:6d107d67f3c6e7017ab347855cfa995ae711b1a43a623a079b84d99d3d9bcc9a'}
+  - {seq: 2, filename: KR3j0024_002-SBCK.yaml, hash: 'sha256:f62f67cf8eb8ab68afaa8e5fc739df80789657b3c8093601afc3fce7a352dd57'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3j0024_000-SBCK.markers.yaml, hash: 'sha256:898acaeafffc11507f913e9b16725d6d5ab2f037867f85e69e243459763f4afd'}
+  - {seq: 1, role: markers, filename: assets/KR3j0024_001-SBCK.markers.yaml, hash: 'sha256:b3d1bcb108be40855abc9a8d3e2f57a86cec10414d0a16219f7ff1531989214c'}
+  - {seq: 2, role: markers, filename: assets/KR3j0024_002-SBCK.markers.yaml, hash: 'sha256:4132f3ea52e28e5c9fc6c00041a181e9c51383a993f98dc8ad0da590ba74179c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3j0024_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 195
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3j0024_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 5364
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0024_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 5009
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:a05b43cfa6d957d8167cdba69a4d8d774ca189c8752489c55827e2c9418e40f0

@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR3j0024/v1
+canonical_location: https://kanripo.org/bkk/KR3j0024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 獨斷
+  identifiers:
+    krp: KR3j0024
+  tags:
+    tls-dates: dat05000
+    kr-categories: KR3j
+    tls-internal:
+    - tr-en
+    - swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0024.xml
+  edition:
+    short: bkk
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+assets:
+  parts:
+  - {seq: 1, filename: KR3j0024_001.yaml, hash: 'sha256:f95254b456e5bfd6075e422a67b831aa963280aca622b4ed9568065a376adbfc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3j0024_001.markers.yaml, hash: 'sha256:cd5a67cd7f4a721cae6836912dc081f62613b10376047677798185a93819d5e5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3j0024_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 9892
+  label: 獨斷
+  type: section
+  level: 1
+hash: sha256:1c4e529a6a06ad9dc7d119401f53d1de45f04e06228a668e1d44d7bfbcbaa532
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

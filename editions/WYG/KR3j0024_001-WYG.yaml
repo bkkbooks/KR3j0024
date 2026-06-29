@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0024/WYG/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 獨斷
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-12 00:49:52.176666'
+  source:
+    repository: kanripo
+    path: KR3j0024/KR3j0024_001.txt
+hash: sha256:9e4d6be4be1f54dc897dcfe9c984994ce366b24bd1fc83ca164bc2fd14a7fc10

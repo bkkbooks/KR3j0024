@@ -1,0 +1,109 @@
+canonical_identifier: bkk:krp/KR3j0024/krp/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR3j0024_SBCK_000-1a01}
+  - {type: indent, offset: 0, content: 　, id: KR3j0024_krp_000-bkkind1}
+  - {type: variant, offset: 0, length: 0, content: '', WYG: 欽定四庫全書子部十}
+  - {type: page-break, offset: 0, content: '', id: KR3j0024_WYG_000-1a, image: WYG0850/WYG0850-0075a.png}
+  - {type: variant, offset: 2, length: 5, content: 序或有遺予, WYG: 雜家類二雜考之屬提要臣等謹案獨斷二巻}
+  - {type: 'kr:newline', offset: 3, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl2}
+  - {type: line-break, offset: 3, content: '', id: KR3j0024_SBCK_000-1a02}
+  - {type: indent, offset: 3, content: 　, id: KR3j0024_krp_000-bkkind2}
+  - {type: variant, offset: 8, length: 4, content: 左中郎將, WYG: ''}
+  - {type: variant, offset: 14, length: 0, content: '', WYG: 撰王應麟玉海謂是書間有顛錯嘉祐中余擇中更為次序釋以己説故别本題新定}
+  - {type: 'kr:newline', offset: 16, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl3}
+  - {type: line-break, offset: 16, content: '', id: KR3j0024_SBCK_000-1a03}
+  - {type: indent, offset: 16, content: 　, id: KR3j0024_krp_000-bkkind3}
+  - {type: variant, offset: 16, length: 1, content: 喜, WYG: 擇中之本今不𫝊然今書中序厯代帝系末云從髙祖乙未至今壬子嵗四百一十年壬子為靈帝建寧五年而靈帝世系末行小註乃有二十二年之事又有獻帝之諡則决非邕之本文蓋後人亦有所竄亂也是書於禮制多信禮記不從周官若五等封爵全與大司徒異而各條解義與康成禮註合者甚多}
+  - {type: page-break, offset: 16, content: '', id: KR3j0024_WYG_000-1b, image: WYG0850/WYG0850-0075b.png}
+  - {type: variant, offset: 18, length: 0, content: '', WYG: 釋六祝一條與康成大祝註字句全符則其所根據當同出一}
+  - {type: variant, offset: 19, length: 0, content: '', WYG: 又續漢書輿服志樊噲冠廣九寸髙七寸前後出各四寸是書則謂髙七寸前出四寸其詞小異劉昭輿服志註引獨斷曰三公諸侯九旒卿七旒今本則作三公九諸侯卿七建華冠註引獨斷曰其狀若婦人縷鹿今本並無此文又初學記引獨斷曰乗輿}
+  - {type: page-break, offset: 19, content: '', id: KR3j0024_WYG_000-2a, image: WYG0850/WYG0850-0076a.png}
+  - {type: variant, offset: 20, length: 2, content: 近古, WYG: 車皆副轄者施轄於外乃復設轄者}
+  - {type: variant, offset: 23, length: 11, content: 爰命二刻之嗟乎邕在東漢, WYG: 與今}
+  - {type: 'kr:newline', offset: 31, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl4}
+  - {type: line-break, offset: 31, content: '', id: KR3j0024_SBCK_000-1a04}
+  - {type: indent, offset: 31, content: 　, id: KR3j0024_krp_000-bkkind4}
+  - {type: variant, offset: 35, length: 30, content: 以文學見重於時而且以孝行名何失足雚奸竟罹誅殛則所謂孝所謂學者, WYG: ''}
+  - {type: 'kr:newline', offset: 46, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl5}
+  - {type: line-break, offset: 46, content: '', id: KR3j0024_SBCK_000-1a05}
+  - {type: indent, offset: 46, content: 　, id: KR3j0024_krp_000-bkkind5}
+  - {type: 'kr:newline', offset: 61, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl6}
+  - {type: line-break, offset: 61, content: '', id: KR3j0024_SBCK_000-1a06}
+  - {type: indent, offset: 61, content: 　, id: KR3j0024_krp_000-bkkind6}
+  - {type: variant, offset: 66, length: 0, content: '', WYG: 全異此或諸家援引偶訛或今本𫝊冩脱誤均未}
+  - {type: variant, offset: 68, length: 1, content: 矣, WYG: 然全書條理統貫雖小有參錯固不害其宏㫖究考證家之淵藪也乾隆四十六年九月恭校上總纂官臣紀昀臣陸錫熊臣孫}
+  - {type: page-break, offset: 68, content: '', id: KR3j0024_WYG_000-2b, image: WYG0850/WYG0850-0076b.png}
+  - {type: variant, offset: 70, length: 21, content: 君子立身一敗萬事瓦裂者可鍳也巳然班孟堅有漢, WYG: 毅總校官臣陸費墀欽定四庫全}
+  - {type: page-break, offset: 70, content: '', id: KR3j0024_WYG_001-1a, image: WYG0850/WYG0850-0076c.png}
+  - {type: 'kr:newline', offset: 76, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl7}
+  - {type: line-break, offset: 76, content: '', id: KR3j0024_SBCK_000-1a07}
+  - {type: indent, offset: 76, content: 　, id: KR3j0024_krp_000-bkkind7}
+  - {type: 'kr:newline', offset: 91, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl8}
+  - {type: line-break, offset: 91, content: '', id: KR3j0024_SBCK_000-1a08}
+  - {type: indent, offset: 91, content: 　, id: KR3j0024_krp_000-bkkind8}
+  - {type: variant, offset: 92, length: 103, content: 而伯喈有此固足傳也若彼鈎黨諸君子舉不頼是卒烜赫宇宙間與風霆日星相爲悠乆乃不待刻而自流衍布濩使邕得與斯列則死且不朽而是書雖不傳可也覽者尚當有感於斯云云弘治癸亥孟秋之吉賜進士第僉湖廣按察司事分巡湖北道安成劉遜序, WYG: ''}
+  - {type: 'kr:newline', offset: 106, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl9}
+  - {type: page-break, offset: 106, content: '', id: KR3j0024_SBCK_000-1b}
+  - {type: 'kr:newline', offset: 106, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl10}
+  - {type: line-break, offset: 106, content: '', id: KR3j0024_SBCK_000-1b01}
+  - {type: indent, offset: 106, content: 　, id: KR3j0024_krp_000-bkkind9}
+  - {type: 'kr:newline', offset: 121, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl11}
+  - {type: line-break, offset: 121, content: '', id: KR3j0024_SBCK_000-1b02}
+  - {type: indent, offset: 121, content: 　, id: KR3j0024_krp_000-bkkind10}
+  - {type: variant, offset: 134, length: 1, content: 衍, SBCK: 􅄛}
+  - {type: 'kr:newline', offset: 136, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl12}
+  - {type: line-break, offset: 136, content: '', id: KR3j0024_SBCK_000-1b03}
+  - {type: indent, offset: 136, content: 　, id: KR3j0024_krp_000-bkkind11}
+  - {type: variant, offset: 136, length: 1, content: 濩, SBCK: 􅇴}
+  - {type: 'kr:newline', offset: 151, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl13}
+  - {type: line-break, offset: 151, content: '', id: KR3j0024_SBCK_000-1b04}
+  - {type: indent, offset: 151, content: 　, id: KR3j0024_krp_000-bkkind12}
+  - {type: 'kr:newline', offset: 166, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl14}
+  - {type: line-break, offset: 166, content: '', id: KR3j0024_SBCK_000-1b05}
+  - {type: indent, offset: 166, content: 　, id: KR3j0024_krp_000-bkkind13}
+  - {type: 'kr:newline', offset: 174, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl15}
+  - {type: line-break, offset: 174, content: '', id: KR3j0024_SBCK_000-1b06}
+  - {type: 'kr:newline', offset: 190, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl16}
+  - {type: line-break, offset: 190, content: '', id: KR3j0024_SBCK_000-1b07}
+  - {type: indent, offset: 190, content: 　, id: KR3j0024_krp_000-bkkind14}
+  - {type: 'kr:newline', offset: 195, content: '
+
+      ', id: KR3j0024_krp_000-bkkkrnewl17}
+  back: []
+hash: sha256:eb4826b5e8f121b16bc01abb46c11ec572be9c106ee4b6f91d43dede17bcbde0
